@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+        h1{
+            color: black;
+            text-decoration: green underline;
+        }
+    .links{
+        display: flex;
+        list-style: none;
+        justify-content: space-around;
+        background-color: green;
+        color:white
+    }
+    .links li{
+        color: white;
+        text-decoration: none;
+        font-size: 20px;  
+    }
+
+    .first-div{
+        display: flex;
+        justify-content: space-between;
+        padding: 20px;
+        background-color: aliceblue;
+    }
+
+    .first-div div{
+        width: 30%;
+        padding: 20px;
+        background-color: antiquewhite;
+        text-align: center;
+        border-radius: 10px;
+    }
+
+    #profile{
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+    }
