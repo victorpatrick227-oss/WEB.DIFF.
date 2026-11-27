@@ -1,16 +1,387 @@
+
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>My Coursework</title>
-  </head>
-  <body>
-    <h1>WELCOME TO MY COURSEWORK</h1>
-    <h2>My Projects</h2>
-    <ul>
-<li><a href="calculator.html">Open My Calculator</a></li>
-          <li><a href="practice.html">open my first page</a></li>
-        <li><a href="page2.html">Open My Second Page</a></li>
-    </ul>
-        
-  </body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kintu Victor Patrick | Computer Science Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fa;
+            color: #17243c;
+        }
+
+        /* NAVIGATION */
+
+        nav {
+            background: #08152b;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            color: #e9bd62;
+            font-size: 21px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #e9bd62;
+        }
+
+        /* HERO SECTION */
+
+        .hero {
+            background: linear-gradient(135deg, #08152b, #172d50);
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .hero .welcome {
+            color: #e9bd62;
+            letter-spacing: 3px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 43px;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 span {
+            color: #e9bd62;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        .hero-button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 14px 28px;
+            background: #e9bd62;
+            color: #08152b;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .hero-button:hover {
+            background: white;
+            transform: translateY(-4px);
+        }
+
+        /* ABOUT SECTION */
+
+        .section {
+            padding: 75px 8%;
+        }
+
+        .section-heading {
+            text-align: center;
+            font-size: 30px;
+            color: #10284b;
+            margin-bottom: 18px;
+        }
+
+        .gold-line {
+            width: 65px;
+            height: 4px;
+            background: #d6a944;
+            margin: 0 auto 35px;
+            border-radius: 5px;
+        }
+
+        .about {
+            max-width: 800px;
+            margin: auto;
+            text-align: center;
+            line-height: 1.9;
+            color: #555;
+            font-size: 16px;
+        }
+
+        /* PROJECT CARDS */
+
+        .projects-section {
+            background: #eaf0f7;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px 25px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+            border-bottom: 4px solid #d6a944;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.13);
+        }
+
+        .icon {
+            font-size: 38px;
+            margin-bottom: 18px;
+        }
+
+        .card h3 {
+            color: #10284b;
+            margin-bottom: 14px;
+            font-size: 21px;
+        }
+
+        .card p {
+            color: #666;
+            line-height: 1.7;
+            margin-bottom: 22px;
+            font-size: 14px;
+        }
+
+        .card a {
+            display: inline-block;
+            background: #10284b;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .card a:hover {
+            background: #d6a944;
+            color: #08152b;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #08152b;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            line-height: 2;
+        }
+
+        footer h2 {
+            color: #e9bd62;
+            margin-bottom: 12px;
+        }
+
+        footer p {
+            font-size: 14px;
+        }
+
+        /* MOBILE RESPONSIVENESS */
+
+        @media (max-width: 600px) {
+
+            nav {
+                justify-content: center;
+                gap: 18px;
+            }
+
+            nav ul {
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+
+            .hero {
+                padding: 75px 15px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .hero p {
+                font-size: 15px;
+            }
+
+            .section {
+                padding: 55px 6%;
+            }
+
+            .section-heading {
+                font-size: 25px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <nav>
+        <div class="logo">KVP.</div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Coursework</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+
+    <header class="hero" id="home">
+
+        <p class="welcome">WELCOME TO MY DIGITAL WORLD</p>
+
+        <h1>I'm <span>Kintu Victor Patrick</span></h1>
+
+        <p>Bachelor of Computer Science</p>
+
+        <p>Exploring Technology, Creativity and Innovation.</p>
+
+        <a href="#projects" class="hero-button">
+            Explore My Coursework
+        </a>
+
+    </header>
+
+    <!-- ABOUT SECTION -->
+
+    <section class="section" id="about">
+
+        <h2 class="section-heading">About My Portfolio</h2>
+
+        <div class="gold-line"></div>
+
+        <p class="about">
+            Welcome to my academic portfolio. This platform showcases
+            my coursework, practical assignments and learning journey
+            in Computer Science. It reflects my growing knowledge
+            of programming, web development and computer technologies.
+            My goal is to develop innovative solutions through
+            creativity, continuous learning and technology.
+        </p>
+
+    </section>
+
+    <!-- COURSEWORK SECTION -->
+
+    <section class="section projects-section" id="projects">
+
+        <h2 class="section-heading">My Coursework</h2>
+
+        <div class="gold-line"></div>
+
+        <p class="about">
+            Explore my practical projects and academic work below.
+        </p>
+
+        <div class="projects">
+
+            <div class="card">
+                <div class="icon">🧮</div>
+                <h3>Calculator Project</h3>
+                <p>
+                    A practical calculator project demonstrating
+                    my understanding of web design and development.
+                </p>
+                <a href="calculator.html">View Project</a>
+            </div>
+
+            <div class="card">
+                <div class="icon">👨‍💻</div>
+                <h3>Personal CV</h3>
+                <p>
+                    A personal curriculum vitae designed using
+                    HTML and CSS technologies.
+                </p>
+                <a href="cv.html">View Project</a>
+            </div>
+
+            <div class="card">
+                <div class="icon">🎨</div>
+                <h3>Layout Project</h3>
+                <p>
+                    A practical demonstration of webpage structure,
+                    layout and styling.
+                </p>
+                <a href="layout.html">View Project</a>
+            </div>
+
+            <div class="card">
+                <div class="icon">📄</div>
+                <h3>Webpage Two</h3>
+                <p>
+                    An additional practical webpage developed
+                    during my web development studies.
+                </p>
+                <a href="page2.html">View Project</a>
+            </div>
+
+            <div class="card">
+                <div class="icon">🌐</div>
+                <h3>Webpage Three</h3>
+                <p>
+                    Another web development exercise showcasing
+                    my growing practical skills.
+                </p>
+                <a href="page3.html">View Project</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>Kintu Victor Patrick</h2>
+
+        <p>Bachelor of Computer Science</p>
+
+        <p>Learning Today, Innovating Tomorrow.</p>
+
+        <p>&copy; 2026 Kintu Victor Patrick. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
 </html>
