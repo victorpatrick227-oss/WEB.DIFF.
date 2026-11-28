@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Faculty of Science</title>
+
+    <title>My Coursework Website</title>
 
     <style>
         * {
@@ -22,110 +23,108 @@
             background: #102a43;
             color: white;
             text-align: center;
-            padding: 30px 15px;
+            padding: 55px 20px;
         }
 
         header h1 {
-            margin: 0;
-            font-size: 28px;
+            font-size: 32px;
+            margin-bottom: 12px;
         }
 
-        nav {
+        header p {
+            font-size: 17px;
+        }
+
+        .gold-line {
+            width: 80px;
+            height: 4px;
             background: #d9a441;
-            padding: 15px;
-            text-align: center;
-        }
-
-        nav a {
-            color: #102a43;
-            text-decoration: none;
-            font-weight: bold;
-            margin: 10px;
-            display: inline-block;
+            margin: 20px auto;
+            border-radius: 5px;
         }
 
         main {
             width: 90%;
-            max-width: 1100px;
-            margin: 30px auto;
+            max-width: 1000px;
+            margin: 40px auto;
+            text-align: center;
         }
 
-        h2 {
+        main h2 {
             color: #102a43;
-            text-align: center;
+            font-size: 27px;
         }
 
-        table {
-            width: 100%;
-            border-collapse: collapse;
+        .intro {
+            color: #596b7a;
+            line-height: 1.6;
+            margin-bottom: 35px;
+        }
+
+        .coursework {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
             background: white;
-            margin: 20px 0 35px;
+            padding: 30px 20px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.10);
+            border-top: 5px solid #d9a441;
+            transition: transform 0.3s;
         }
 
-        th, td {
-            border: 1px solid #b8c5d1;
-            padding: 12px;
-            text-align: center;
+        .card:hover {
+            transform: translateY(-7px);
         }
 
-        th {
+        .card h3 {
+            color: #102a43;
+            font-size: 21px;
+        }
+
+        .card p {
+            color: #64748b;
+            line-height: 1.5;
+        }
+
+        .card a {
+            display: inline-block;
             background: #102a43;
             color: white;
+            padding: 12px 22px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 12px;
+            font-weight: bold;
         }
 
-        .faculties {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 22px;
-            margin-top: 25px;
-        }
-
-        .faculty {
-            background: white;
-            border-radius: 10px;
-            overflow: hidden;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.12);
-            text-align: center;
-            padding-bottom: 20px;
-        }
-
-        .faculty img {
-            width: 100%;
-            height: 190px;
-            object-fit: cover;
-            display: block;
-        }
-
-        .faculty h3 {
+        .card a:hover {
+            background: #d9a441;
             color: #102a43;
-            padding: 0 10px;
-        }
-
-        .faculty p {
-            padding: 0 15px;
-            line-height: 1.5;
         }
 
         footer {
             background: #102a43;
             color: white;
             text-align: center;
-            padding: 18px;
-            margin-top: 40px;
+            padding: 22px;
+            margin-top: 50px;
+        }
+
+        footer p {
+            margin: 5px;
         }
 
         @media (max-width: 600px) {
             header h1 {
-                font-size: 21px;
+                font-size: 25px;
             }
 
-            main {
-                width: 94%;
-            }
-
-            th, td {
-                padding: 8px;
-                font-size: 13px;
+            main h2 {
+                font-size: 23px;
             }
         }
     </style>
@@ -133,104 +132,61 @@
 
 <body>
 
-<header>
-    <h1>BACHELOR OF COMPUTER SCIENCE</h1>
-    <p>Faculty Information and Academic Services</p>
-</header>
+    <header>
+        <h1>WELCOME TO MY COURSEWORK WEBSITE</h1>
 
-<nav>
-    <a href="#search">SEARCH</a>
-    <a href="#academic">ACADEMIC</a>
-    <a href="#study">STUDY AT UMU</a>
-    <a href="#services">SERVICES</a>
-    <a href="#research">RESEARCH</a>
-</nav>
+        <div class="gold-line"></div>
 
-<main>
+        <p>KINTU VICTOR PATRICK</p>
+        <p>Bachelor of Computer Science</p>
+    </header>
 
-    <section id="academic">
-        <h2>STUDENT INFORMATION</h2>
+    <main>
 
-        <table>
-            <tr>
-                <th>STUDENT NAME</th>
-                <th>TELEPHONE NUMBER</th>
-            </tr>
+        <h2>MY COURSEWORK PROJECTS</h2>
 
-            <tr>
-                <td>Kamya Jonah</td>
-                <td>0704582027</td>
-            </tr>
+        <p class="intro">
+            Welcome to my academic coursework website.
+            Explore my practical work and projects below.
+        </p>
 
-            <tr>
-                <td rowspan="3">Kato Bosco</td>
-                <td>0700947211</td>
-            </tr>
+        <div class="coursework">
 
-            <tr>
-                <td>0784556211</td>
-            </tr>
-
-            <tr>
-                <td>0798342567</td>
-            </tr>
-
-            <tr>
-                <td>Kakeeto Peter</td>
-                <td>0701510172</td>
-            </tr>
-        </table>
-    </section>
-
-    <section id="study">
-        <h2>OUR FACULTIES</h2>
-
-        <div class="faculties">
-
-            <div class="faculty">
-                <img
-                    src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=800"
-                    alt="University students studying together">
-
-                <h3>FACULTY OF EDUCATION</h3>
+            <div class="card">
+                <h3>Calculator</h3>
                 <p>
-                    The Faculty of Education focuses on teaching,
-                    learning and the development of knowledge.
+                    An interactive calculator created
+                    as part of my web development practice.
                 </p>
+                <a href="calculator.html">Open my calculator</a>
             </div>
 
-            <div class="faculty">
-                <img
-                    src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800"
-                    alt="Green agricultural fields">
-
-                <h3>FACULTY OF AGRICULTURE</h3>
+            <div class="card">
+                <h3>My First Page</h3>
                 <p>
-                    The Faculty of Agriculture focuses on farming,
-                    food production and agricultural development.
+                    My first HTML practical exercise
+                    demonstrating basic web page structure.
                 </p>
+                <a href="practice.html">Open my first page</a>
             </div>
 
-            <div class="faculty">
-                <img
-                    src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800"
-                    alt="Science laboratory with research equipment">
-
-                <h3>FACULTY OF SCIENCE</h3>
+            <div class="card">
+                <h3>My Second Page</h3>
                 <p>
-                    The Faculty of Science promotes scientific
-                    learning, research and innovation.
+                    A web page demonstrating tables,
+                    navigation and faculty information.
                 </p>
+                <a href="page2.html">Open my second page</a>
             </div>
 
         </div>
-    </section>
 
-</main>
+    </main>
 
-<footer>
-    <p>Student Coursework | Bachelor of Computer Science</p>
-</footer>
+    <footer>
+        <p>Kintu Victor Patrick</p>
+        <p>Bachelor of Computer Science | Web Development Coursework</p>
+    </footer>
 
 </body>
 </html>
