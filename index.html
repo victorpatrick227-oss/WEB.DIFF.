@@ -4,345 +4,233 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kintu Victor Patrick | Coursework</title>
+    <title>Faculty of Science</title>
 
     <style>
         * {
-            margin: 0;
-            padding: 0;
             box-sizing: border-box;
         }
 
         body {
-            font-family: 'Segoe UI', Arial, sans-serif;
-            background: #f1f4fa;
-            color: #17243c;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f5fa;
+            color: #263238;
         }
 
-        /* NAVIGATION */
+        header {
+            background: #102a43;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
 
         nav {
-            background: #07152c;
-            padding: 22px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .logo {
-            color: #f4c76b;
-            font-size: 25px;
-            font-weight: bold;
-            letter-spacing: 2px;
+            background: #d9a441;
+            padding: 15px;
+            text-align: center;
         }
 
         nav a {
-            color: white;
+            color: #102a43;
             text-decoration: none;
             font-weight: bold;
-        }
-
-        nav a:hover {
-            color: #f4c76b;
-        }
-
-        /* HERO */
-
-        .hero {
-            background: linear-gradient(135deg, #07152c, #243e65);
-            padding: 100px 20px;
-            text-align: center;
-            color: white;
-        }
-
-        .hero .tag {
-            color: #f4c76b;
-            letter-spacing: 4px;
-            font-size: 13px;
-            margin-bottom: 25px;
-        }
-
-        .hero h1 {
-            font-size: 43px;
-            margin-bottom: 18px;
-        }
-
-        .hero h1 span {
-            color: #f4c76b;
-        }
-
-        .hero p {
-            font-size: 17px;
-            line-height: 2;
-            color: #e0e7f3;
-        }
-
-        .hero-btn {
+            margin: 10px;
             display: inline-block;
-            margin-top: 30px;
-            background: #f4c76b;
-            color: #07152c;
-            padding: 15px 30px;
-            border-radius: 30px;
-            text-decoration: none;
-            font-weight: bold;
-            transition: 0.3s;
         }
 
-        .hero-btn:hover {
+        main {
+            width: 90%;
+            max-width: 1100px;
+            margin: 30px auto;
+        }
+
+        h2 {
+            color: #102a43;
+            text-align: center;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
             background: white;
-            transform: translateY(-4px);
+            margin: 20px 0 35px;
         }
 
-        /* COURSEWORK */
-
-        .coursework {
-            padding: 80px 8%;
-        }
-
-        .heading {
+        th, td {
+            border: 1px solid #b8c5d1;
+            padding: 12px;
             text-align: center;
-            font-size: 32px;
-            color: #10284b;
-            margin-bottom: 15px;
         }
 
-        .line {
-            width: 70px;
-            height: 4px;
-            background: #e4b64f;
-            margin: 0 auto 25px;
-            border-radius: 10px;
+        th {
+            background: #102a43;
+            color: white;
         }
 
-        .description {
-            text-align: center;
-            color: #687386;
-            line-height: 1.8;
-            margin-bottom: 45px;
-        }
-
-        .projects {
+        .faculties {
             display: grid;
-            grid-template-columns:
-                repeat(auto-fit, minmax(240px, 1fr));
-            gap: 30px;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 22px;
+            margin-top: 25px;
         }
 
-        .card {
+        .faculty {
             background: white;
-            padding: 35px 25px;
-            border-radius: 16px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.12);
             text-align: center;
-            border: 1px solid #e5e9f0;
-            box-shadow: 0 8px 25px rgba(13, 35, 68, 0.07);
-            transition: 0.35s;
+            padding-bottom: 20px;
         }
 
-        .card:hover {
-            transform: translateY(-12px);
-            box-shadow: 0 15px 35px rgba(13, 35, 68, 0.15);
-            border-bottom: 5px solid #e4b64f;
+        .faculty img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+            display: block;
         }
 
-        .icon {
-            width: 75px;
-            height: 75px;
-            background: #edf1f8;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 35px;
-            margin: 0 auto 22px;
+        .faculty h3 {
+            color: #102a43;
+            padding: 0 10px;
         }
 
-        .card h3 {
-            color: #10284b;
-            font-size: 21px;
-            margin-bottom: 15px;
+        .faculty p {
+            padding: 0 15px;
+            line-height: 1.5;
         }
-
-        .card p {
-            color: #697386;
-            font-size: 14px;
-            line-height: 1.8;
-            margin-bottom: 25px;
-        }
-
-        .card a {
-            display: inline-block;
-            background: #10284b;
-            color: white;
-            text-decoration: none;
-            padding: 13px 22px;
-            border-radius: 7px;
-            font-size: 14px;
-            font-weight: bold;
-            transition: 0.3s;
-        }
-
-        .card a:hover {
-            background: #e4b64f;
-            color: #07152c;
-        }
-
-        /* FOOTER */
 
         footer {
-            background: #07152c;
+            background: #102a43;
             color: white;
-            padding: 40px 20px;
             text-align: center;
-            line-height: 2;
+            padding: 18px;
+            margin-top: 40px;
         }
-
-        footer h3 {
-            color: #f4c76b;
-            margin-bottom: 10px;
-            font-size: 22px;
-        }
-
-        footer p {
-            font-size: 14px;
-            color: #d4dceb;
-        }
-
-        /* MOBILE DESIGN */
 
         @media (max-width: 600px) {
-            nav {
-                padding: 18px 6%;
+            header h1 {
+                font-size: 21px;
             }
 
-            .hero {
-                padding: 75px 15px;
+            main {
+                width: 94%;
             }
 
-            .hero h1 {
-                font-size: 30px;
-            }
-
-            .hero p {
-                font-size: 15px;
-            }
-
-            .coursework {
-                padding: 55px 6%;
-            }
-
-            .heading {
-                font-size: 26px;
+            th, td {
+                padding: 8px;
+                font-size: 13px;
             }
         }
-
     </style>
 </head>
 
 <body>
 
-    <nav>
-        <div class="logo">KVP.</div>
-        <a href="#coursework">MY PROJECTS</a>
-    </nav>
+<header>
+    <h1>BACHELOR OF COMPUTER SCIENCE</h1>
+    <p>Faculty Information and Academic Services</p>
+</header>
 
-    <!-- WELCOME SECTION -->
+<nav>
+    <a href="#search">SEARCH</a>
+    <a href="#academic">ACADEMIC</a>
+    <a href="#study">STUDY AT UMU</a>
+    <a href="#services">SERVICES</a>
+    <a href="#research">RESEARCH</a>
+</nav>
 
-    <header class="hero">
+<main>
 
-        <p class="tag">MY ACADEMIC PORTFOLIO</p>
+    <section id="academic">
+        <h2>STUDENT INFORMATION</h2>
 
-        <h1>Welcome to <span>My Coursework</span></h1>
+        <table>
+            <tr>
+                <th>STUDENT NAME</th>
+                <th>TELEPHONE NUMBER</th>
+            </tr>
 
-        <p>Kintu Victor Patrick</p>
+            <tr>
+                <td>Kamya Jonah</td>
+                <td>0704582027</td>
+            </tr>
 
-        <p>Bachelor of Computer Science</p>
+            <tr>
+                <td rowspan="3">Kato Bosco</td>
+                <td>0700947211</td>
+            </tr>
 
-        <p>Creativity • Technology • Innovation</p>
+            <tr>
+                <td>0784556211</td>
+            </tr>
 
-        <a href="#coursework" class="hero-btn">
-            Explore My Projects ↓
-        </a>
+            <tr>
+                <td>0798342567</td>
+            </tr>
 
-    </header>
+            <tr>
+                <td>Kakeeto Peter</td>
+                <td>0701510172</td>
+            </tr>
+        </table>
+    </section>
 
-    <!-- THREE COURSEWORK PROJECTS -->
+    <section id="study">
+        <h2>OUR FACULTIES</h2>
 
-    <section class="coursework" id="coursework">
+        <div class="faculties">
 
-        <h2 class="heading">My Coursework Projects</h2>
+            <div class="faculty">
+                <img
+                    src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=800"
+                    alt="University students studying together">
 
-        <div class="line"></div>
-
-        <p class="description">
-            Welcome to my learning journey.
-            Explore my three practical web development projects below.
-        </p>
-
-        <div class="projects">
-
-            <div class="card">
-
-                <div class="icon">🧮</div>
-
-                <h3>Calculator</h3>
-
+                <h3>FACULTY OF EDUCATION</h3>
                 <p>
-                    A practical calculator project demonstrating
-                    my understanding of web development and design.
+                    The Faculty of Education focuses on teaching,
+                    learning and the development of knowledge.
                 </p>
-
-                <a href="calculator.html">Open My Calculator →</a>
-
             </div>
 
-            <div class="card">
+            <div class="faculty">
+                <img
+                    src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800"
+                    alt="Green agricultural fields">
 
-                <div class="icon">🌐</div>
-
-                <h3>My First Page</h3>
-
+                <h3>FACULTY OF AGRICULTURE</h3>
                 <p>
-                    My first practical webpage, showcasing
-                    my introduction to HTML and web design.
+                    The Faculty of Agriculture focuses on farming,
+                    food production and agricultural development.
                 </p>
-
-                <a href="practice.html">Open My First Page →</a>
-
             </div>
 
-            <div class="card">
+            <div class="faculty">
+                <img
+                    src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800"
+                    alt="Science laboratory with research equipment">
 
-                <div class="icon">💻</div>
-
-                <h3>My Second Page</h3>
-
+                <h3>FACULTY OF SCIENCE</h3>
                 <p>
-                    My second practical webpage, demonstrating
-                    my growing web development skills.
+                    The Faculty of Science promotes scientific
+                    learning, research and innovation.
                 </p>
-
-                <a href="page2.html">Open My Second Page →</a>
-
             </div>
 
         </div>
-
     </section>
 
-    <!-- FOOTER -->
+</main>
 
-    <footer>
-
-        <h3>Kintu Victor Patrick</h3>
-
-        <p>Bachelor of Computer Science</p>
-
-        <p>Learning Today, Innovating Tomorrow.</p>
-
-        <p>© 2026 All Rights Reserved.</p>
-
-    </footer>
+<footer>
+    <p>Student Coursework | Bachelor of Computer Science</p>
+</footer>
 
 </body>
 </html>
