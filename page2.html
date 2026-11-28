@@ -4,218 +4,157 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Diploma of Science in Computer Science</title>
+    <title>Faculty of Science</title>
 
     <style>
         * {
-            margin: 0;
-            padding: 0;
             box-sizing: border-box;
         }
 
         body {
+            margin: 0;
             font-family: Arial, sans-serif;
-            background: #f3f6fa;
-            color: #17243c;
+            background: #f2f5fa;
+            color: #263238;
         }
 
         header {
-            background: linear-gradient(135deg, #08152b, #294c73);
+            background: #102a43;
             color: white;
             text-align: center;
-            padding: 45px 15px;
+            padding: 30px 15px;
         }
 
         header h1 {
-            color: #f4c76b;
-            font-size: 30px;
-            margin-bottom: 12px;
-        }
-
-        header p {
-            line-height: 1.8;
+            margin: 0;
+            font-size: 28px;
         }
 
         nav {
-            background: #10284b;
-            padding: 18px;
+            background: #d9a441;
+            padding: 15px;
             text-align: center;
         }
 
         nav a {
-            color: white;
+            color: #102a43;
             text-decoration: none;
-            margin: 12px;
             font-weight: bold;
+            margin: 10px;
+            display: inline-block;
         }
 
-        nav a:hover {
-            color: #f4c76b;
+        main {
+            width: 90%;
+            max-width: 1100px;
+            margin: 30px auto;
         }
 
-        .students {
-            padding: 45px 15px;
-            text-align: center;
-        }
-
-        .students h2,
-        .faculties h2 {
-            color: #10284b;
-            margin-bottom: 25px;
+        h2 {
+            color: #102a43;
             text-align: center;
         }
 
         table {
-            width: 90%;
-            max-width: 650px;
-            margin: auto;
+            width: 100%;
             border-collapse: collapse;
             background: white;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            margin: 20px 0 35px;
         }
 
         th, td {
-            padding: 15px;
-            border: 1px solid #dce2eb;
+            border: 1px solid #b8c5d1;
+            padding: 12px;
+            text-align: center;
         }
 
         th {
-            background: #10284b;
+            background: #102a43;
             color: white;
         }
 
-        .table-title {
-            background: #d6a944;
-            color: #08152b;
-            font-weight: bold;
-        }
-
-        tr:nth-child(even) {
-            background: #f0f3f8;
-        }
-
         .faculties {
-            padding: 50px 7%;
-            background: #eaf0f7;
-        }
-
-        .faculty-container {
             display: grid;
-            grid-template-columns:
-                repeat(auto-fit, minmax(250px, 1fr));
-            gap: 28px;
-            margin-top: 35px;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 22px;
+            margin-top: 25px;
         }
 
-        .faculty-card {
+        .faculty {
             background: white;
-            border-radius: 13px;
+            border-radius: 10px;
             overflow: hidden;
-            box-shadow: 0 5px 18px rgba(0,0,0,0.09);
-            transition: 0.3s;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+            text-align: center;
+            padding-bottom: 20px;
         }
 
-        .faculty-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 12px 25px rgba(0,0,0,0.15);
-        }
-
-        .faculty-card img {
+        .faculty img {
             width: 100%;
-            height: 210px;
+            height: 190px;
             object-fit: cover;
             display: block;
         }
 
-        .faculty-info {
-            padding: 23px;
+        .faculty h3 {
+            color: #102a43;
+            padding: 0 10px;
         }
 
-        .faculty-info h3 {
-            color: #10284b;
-            margin-bottom: 12px;
-            font-size: 20px;
-        }
-
-        .faculty-info p {
-            color: #606d80;
-            line-height: 1.7;
-            font-size: 14px;
+        .faculty p {
+            padding: 0 15px;
+            line-height: 1.5;
         }
 
         footer {
-            background: #08152b;
+            background: #102a43;
             color: white;
             text-align: center;
-            padding: 30px 15px;
-            line-height: 2;
+            padding: 18px;
+            margin-top: 40px;
         }
 
-        footer h3 {
-            color: #f4c76b;
-        }
-
-        @media(max-width: 600px) {
+        @media (max-width: 600px) {
             header h1 {
-                font-size: 23px;
+                font-size: 21px;
             }
 
-            nav a {
-                display: inline-block;
-                margin: 8px;
-            }
-
-            table {
-                width: 100%;
-                font-size: 13px;
+            main {
+                width: 94%;
             }
 
             th, td {
-                padding: 10px 5px;
-            }
-
-            .faculties {
-                padding: 40px 5%;
+                padding: 8px;
+                font-size: 13px;
             }
         }
-
     </style>
 </head>
 
 <body>
 
-    <header>
-        <h1>DIPLOMA OF SCIENCE IN COMPUTER SCIENCE</h1>
-        <p>Welcome to Our Academic Community</p>
-        <p>Education | Agriculture | Science</p>
-    </header>
+<header>
+    <h1>BACHELOR OF COMPUTER SCIENCE</h1>
+    <p>Faculty Information and Academic Services</p>
+</header>
 
-    <nav>
-        <a href="#">SEARCH</a>
-        <a href="#">ACADEMIC</a>
-        <a href="#">STUDY AT UMU</a>
-        <a href="#">SERVICES</a>
-        <a href="#">RESEARCH</a>
-    </nav>
+<nav>
+    <a href="#search">SEARCH</a>
+    <a href="#academic">ACADEMIC</a>
+    <a href="#study">STUDY AT UMU</a>
+    <a href="#services">SERVICES</a>
+    <a href="#research">RESEARCH</a>
+</nav>
 
-    <!-- STUDENT INFORMATION -->
+<main>
 
-    <section class="students">
-
-        <h2>Computer Science Students</h2>
+    <section id="academic">
+        <h2>STUDENT INFORMATION</h2>
 
         <table>
-
             <tr>
-                <th class="table-title" colspan="2">
-                    DIPLOMA OF SCIENCE IN COMPUTER SCIENCE STUDENTS
-                </th>
-            </tr>
-
-            <tr>
-                <th>NAME</th>
-                <th>PHONE NUMBER</th>
+                <th>STUDENT NAME</th>
+                <th>TELEPHONE NUMBER</th>
             </tr>
 
             <tr>
@@ -240,103 +179,58 @@
                 <td>Kakeeto Peter</td>
                 <td>0701510172</td>
             </tr>
-
         </table>
-
     </section>
 
-    <!-- FACULTIES -->
+    <section id="study">
+        <h2>OUR FACULTIES</h2>
 
-    <section class="faculties">
+        <div class="faculties">
 
-        <h2>Explore Our Faculties</h2>
-
-        <div class="faculty-container">
-
-            <!-- EDUCATION -->
-
-            <div class="faculty-card">
-
+            <div class="faculty">
                 <img
-                    src="https://www.law.nagoya-u.ac.jp/_src/654/nagoya-university-students.jpg?v=1756448976882"
-                    alt="University students attending a classroom lecture">
+                    src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=800"
+                    alt="University students studying together">
 
-                <div class="faculty-info">
-
-                    <h3>FACULTY OF EDUCATION</h3>
-
-                    <p>
-                        The Faculty of Education focuses on teaching,
-                        learning, academic development and preparing
-                        students for professional careers in education.
-                    </p>
-
-                </div>
-
+                <h3>FACULTY OF EDUCATION</h3>
+                <p>
+                    The Faculty of Education focuses on teaching,
+                    learning and the development of knowledge.
+                </p>
             </div>
 
-            <!-- AGRICULTURE -->
-
-            <div class="faculty-card">
-
+            <div class="faculty">
                 <img
-                    src="https://www.viurealspirineus.cat/asset/thumbnail%2C1280%2C720%2Ccenter%2Ccenter/media/pirineus/images/2025/08/04/2025080421271711510.jpg"
-                    alt="Green agricultural crops growing in organized farm rows">
+                    src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800"
+                    alt="Green agricultural fields">
 
-                <div class="faculty-info">
-
-                    <h3>FACULTY OF AGRICULTURE</h3>
-
-                    <p>
-                        The Faculty of Agriculture focuses on crop
-                        production, farming practices, agricultural
-                        innovation and sustainable development.
-                    </p>
-
-                </div>
-
+                <h3>FACULTY OF AGRICULTURE</h3>
+                <p>
+                    The Faculty of Agriculture focuses on farming,
+                    food production and agricultural development.
+                </p>
             </div>
 
-            <!-- SCIENCE -->
-
-            <div class="faculty-card">
-                
-<img
-    src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Science_laboratory.jpg"
-    alt="Students and teachers working in a science laboratory">
+            <div class="faculty">
                 <img
-                    src="https://www.egerton.ac.ke/images/egerton_university/eu_gallery/labs/DSC00049.jpg"
-                    alt="University students carrying out practical laboratory experiments">
+                    src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800"
+                    alt="Science laboratory with research equipment">
 
-                <div class="faculty-info">
-
-                    <h3>FACULTY OF SCIENCE</h3>
-
-                    <p>
-                        The Faculty of Science promotes scientific
-                        discovery, laboratory experiments, research
-                        and practical learning.
-                    </p>
-
-                </div>
-
+                <h3>FACULTY OF SCIENCE</h3>
+                <p>
+                    The Faculty of Science promotes scientific
+                    learning, research and innovation.
+                </p>
             </div>
 
         </div>
-
     </section>
 
-    <footer>
+</main>
 
-        <h3>Diploma of Science in Computer Science</h3>
-
-        <p>Education | Agriculture | Science</p>
-
-        <p>Learning Through Knowledge and Innovation</p>
-
-        <p>&copy; 2026 Academic Coursework</p>
-
-    </footer>
+<footer>
+    <p>Student Coursework | Bachelor of Computer Science</p>
+</footer>
 
 </body>
 </html>
